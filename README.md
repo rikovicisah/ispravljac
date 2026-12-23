@@ -21,3 +21,11 @@ Ako putanja sadrži razmake, stavi je u navodnike.
 Alat radi s običnim tekstualnim fajlovima kao što su `.srt`, `.vtt`, `.txt`, `.csv` i `.md`. Vremenske oznake u titlovima ostaju iste.
 
 Skripta prepravi sadržaj fajla i sačuva original pored njega s nastavkom `.bak`. U ovom primjeru kopija se zove `Moj titl.srt.bak`.
+
+## Licenca i navođenje autora
+
+Copyright © 2026 Isah Riković.
+
+Kod možeš koristiti, kopirati, mijenjati i dijeliti pod uslovom da uz svaku kopiju koda ili njegovog značajnog dijela zadržiš ovu obavijest i referencu ispod. Isti uslov važi za originalne i izmijenjene verzije.
+
+**Autor originalnog projekta:** Isah Riković, [Ispravljac na GitHubu](https://github.com/rikovicisah/ispravljac).
